@@ -1,0 +1,11 @@
+hospital_id,name,lat,lon,employees,capacity
+1,Universitaetsklinikum Bonn,50.6957,7.1027,8000,185
+2,Johanniter Waldkrankenhaus,50.735,7.086,800,18
+3,Gemeinschaftskrankenhaus Bonn,50.739,7.114,700,16
+4,Malteser-Krankenhaus Bonn,50.661,7.15,1200,28
+5,LVR-Klinik Bonn,50.681,7.145,1500,35
+6,St. Marien-Hospital,50.744,7.082,600,14
+7,Evangelisches Klinikum,50.718,7.068,900,21
+8,DRK-Krankenhaus Bonn,50.727,7.131,500,12
+9,GFO Kliniken Bonn,50.747,7.095,650,15
+10,Beethovenklinik,50.732,7.095,312,7
