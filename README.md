@@ -1,4 +1,7 @@
 # Bonn Hospital Allocation - Disaster-Resilient Routing with Integer Linear Programming
+<img width="1434" height="768" alt="Screenshot 2026-05-28 144415" src="https://github.com/user-attachments/assets/f55a82e0-2454-4926-a8bc-3a7058902ac7" />
+
+
 
 A Python reimplementation of an MSc team project that solved the **hospital location-allocation problem** for the city of Bonn under flood scenarios, using **integer linear programming (ILP)**. The original project was written in Java + Gurobi for the report *"Resilience of Transportation Systems in Disaster Situations: Critical Infrastructure"* by Aibek Zurbayev, Gizem Nermin Sen and Reachel Sabir (Bonn, March 2023).
 
