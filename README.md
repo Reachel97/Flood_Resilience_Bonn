@@ -1,4 +1,4 @@
-# Bonn Hospital Allocation — Disaster-Resilient Routing with Integer Linear Programming
+# Bonn Hospital Allocation - Disaster-Resilient Routing with Integer Linear Programming
 
 A Python reimplementation of an MSc team project that solved the **hospital location-allocation problem** for the city of Bonn under flood scenarios, using **integer linear programming (ILP)**. The original project was written in Java + Gurobi for the report *"Resilience of Transportation Systems in Disaster Situations: Critical Infrastructure"* by Aibek Zurbayev, Gizem Nermin Sen and Reachel Sabir (Bonn, March 2023).
 
@@ -12,7 +12,7 @@ Given a set of buildings (population) and a set of hospitals (each with a capaci
 
 Two models are implemented, mirroring the two phases of the original project:
 
-| | **Part 1 — Basic model** | **Part 2 — Waiting-time model** |
+| | **Part 1 - Basic model** | **Part 2 - Waiting-time model** |
 |---|---|---|
 | **Objective** | Minimise total travel distance | Minimise travel time + step-wise waiting time |
 | **Capacities** | Uniform for every hospital | Individual per hospital (∝ employees) |
@@ -25,7 +25,7 @@ A **HQ100 flood scenario** is also implemented: buildings inside a flood polygon
 
 ## Mathematical formulation
 
-### Part 1 — basic ILP
+### Part 1 - basic ILP
 
 $$
 \min \sum_{h \in H} \sum_{b \in B} d(h, b)\, y_{h,b}
@@ -40,7 +40,7 @@ y_{h,b} \le x_h, \qquad
 y_{h,b}, x_h \in \{0,1\}
 $$
 
-### Part 2 — stepwise waiting time
+### Part 2 - stepwise waiting time
 
 $$
 \min \sum_{h \in H} \sum_{b \in B} \sum_{k=1}^{K} \big(d(h, b) + (k-1)\, t_w\big)\, x_{h,b,k}
@@ -102,7 +102,7 @@ After running `main.py` you get:
 | `outputs/part2_hq100_map.html` | Same as above, with the HQ100 flood polygon overlaid |
 | `outputs/comparison_chart.png` | Step distribution, hospital load, cost histogram |
 
-Each HTML map is fully interactive — click a building marker to see its assignment, click a hospital pin for its capacity and employee count.
+Each HTML map is fully interactive - click a building marker to see its assignment, click a hospital pin for its capacity and employee count.
 
 ---
 
@@ -117,10 +117,10 @@ To run on real data, replace `data/hospitals.csv` and `data/buildings.csv` with 
 ## Tech stack
 
 - **Python 3.10+**
-- **PuLP** — modelling layer for the ILPs (ships with the open-source CBC solver)
-- **pandas / NumPy** — data handling
-- **Folium** — interactive Leaflet maps
-- **Matplotlib** — static comparison chart
+- **PuLP** - modelling layer for the ILPs (ships with the open-source CBC solver)
+- **pandas / NumPy** - data handling
+- **Folium** - interactive Leaflet maps
+- **Matplotlib** - static comparison chart
 
 No proprietary solvers required.
 
@@ -128,7 +128,7 @@ No proprietary solvers required.
 
 ## Background
 
-The project addresses the UN Sustainable Development Goals on resilient cities (1.5, 9.1, 13.1). Bonn lies on the Rhine and was directly affected by the **2021 Western European Flood Event** that caused widespread casualties and damage. Effective disaster management depends on being able to re-route the population to functioning healthcare facilities under partially-disrupted infrastructure — exactly the location-allocation problem this code solves.
+The project addresses the UN Sustainable Development Goals on resilient cities (1.5, 9.1, 13.1). Bonn lies on the Rhine and was directly affected by the **2021 Western European Flood Event** that caused widespread casualties and damage. Effective disaster management depends on being able to re-route the population to functioning healthcare facilities under partially-disrupted infrastructure - exactly the location-allocation problem this code solves.
 
 For full context, methodology, results across the three waiting-time intervals (5 / 15 / 45 minutes) and the original Bonn maps, see the project report.
 
